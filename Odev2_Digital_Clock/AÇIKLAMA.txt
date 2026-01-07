@@ -1,0 +1,5 @@
+Saatinin doğruluğu, SysTick zamanlayıcısının sistem saatini (80 MHz) donanımsal olarak birebir takip etmesi sayesinde çok yüksektir ve teorik olarak saniyede tam bir kesme üreterek zaman kaymasını minimize eder; 
+ekran yenileme hızın ise saniyede bir kez (1 Hz) olacak şekilde kurgulanmıştır ki bu, 
+dijital saat uygulamaları için görsel titremeyi önleyen ideal bir frekanstır. 
+Her ne kadar sprintf ve LCD komutlarının kesme (ISR) içerisinde çalıştırılması işlemci üzerinde belirli bir yük oluştursa da, 
+1 saniyelik geniş periyot bu işlemlerin tamamlanması için yeterli süreyi tanıdığından sistemin kararlılığı ve akıcılığı ödev seviyesi için oldukça profesyonel bir seviyededir.

@@ -1,0 +1,9 @@
+Sistemi bir "Emir - Komuta ve Raporlama" zinciri olarak düşünebilirsin:
+
+Emir (PC): Sen arayüzdeki butona bastığında, bilgisayar seri port üzerinden şifreli bir emir (örneğin '1' karakteri) yollar.
+
+İcra (Tiva C): Tiva C bu emri yakalar, ne anlama geldiğini çözer ve fiziksel eylemi gerçekleştirir (Elektriği verip LED'i yakar).
+
+Rapor (Feedback): Görev tamamlanınca, Tiva C sessiz kalmaz; bilgisayara "Görev başarıyla yapıldı" (LED Yandı) şeklinde yazılı bir rapor gönderir.
+
+Özetle: PC beyin gibi emreder, Tiva C kas gibi uygular ve durumu beyne geri bildirir.
